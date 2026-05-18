@@ -67,7 +67,7 @@ export function FeatureTabs() {
             <p className="split-label">{current.label}</p>
             <h3>{current.title}</h3>
             <p>{current.copy}</p>
-            <a className="text-link" href="/demo">
+            <a className="text-link" href="/signup">
               Learn more →
             </a>
           </div>

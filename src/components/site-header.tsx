@@ -26,10 +26,10 @@ export function SiteHeader() {
             <Link href="#download">Download</Link>
           </nav>
           <div className="header-actions">
-            <Link className="sign-in" href="/demo">
+            <Link className="sign-in" href="/signin">
               Sign in
             </Link>
-            <Link className="sign-up" href="/demo">
+            <Link className="sign-up" href="/signup">
               Sign up
             </Link>
           </div>
@@ -41,7 +41,8 @@ export function SiteHeader() {
               <Link href="#professionals">For Professionals</Link>
               <Link href="#pricing">Pricing</Link>
               <Link href="#download">Download</Link>
-              <Link href="/demo">Sign in</Link>
+              <Link href="/signin">Sign in</Link>
+              <Link href="/signup">Sign up</Link>
             </div>
           </details>
         </div>

@@ -12,7 +12,7 @@ export function SiteFooter() {
           <br />
           in your corner.
         </h2>
-        <Link className="btn-primary btn-large" href="/demo">
+        <Link className="btn-primary btn-large" href="/signup">
           Get started today
         </Link>
       </div>
@@ -29,41 +29,41 @@ export function SiteFooter() {
           </div>
           <div>
             <h4>Compare</h4>
-            <Link href="/demo">YNAB</Link>
-            <Link href="/demo">Simplifi</Link>
-            <Link href="/demo">Credit Karma</Link>
-            <Link href="/demo">Mint</Link>
+            <Link href="/signup">YNAB</Link>
+            <Link href="/signup">Simplifi</Link>
+            <Link href="/signup">Credit Karma</Link>
+            <Link href="/signup">Mint</Link>
           </div>
           <div>
             <h4>Calculators</h4>
-            <Link href="/demo">Financial Health</Link>
-            <Link href="/demo">Debt Payoff</Link>
-            <Link href="/demo">Mortgage</Link>
+            <Link href="/signup">Financial Health</Link>
+            <Link href="/signup">Debt Payoff</Link>
+            <Link href="/signup">Mortgage</Link>
           </div>
           <div>
             <h4>Resources</h4>
-            <Link href="/demo">What&apos;s New</Link>
-            <Link href="/demo">Bank Connections</Link>
-            <Link href="/demo">Professional Directory</Link>
-            <Link href="/demo">Pebble in Canada</Link>
-            <Link href="/demo">Terms of Use</Link>
-            <Link href="/demo">Privacy Policy</Link>
+            <Link href="/signup">What&apos;s New</Link>
+            <Link href="/signup">Bank Connections</Link>
+            <Link href="/signup">Professional Directory</Link>
+            <Link href="/signup">Pebble in Canada</Link>
+            <Link href="/signup">Terms of Use</Link>
+            <Link href="/signup">Privacy Policy</Link>
           </div>
           <div>
             <h4>Company</h4>
-            <Link href="/demo">Blog</Link>
-            <Link href="/demo">About</Link>
-            <Link href="/demo">Careers</Link>
-            <Link href="/demo">Press</Link>
-            <Link href="/demo">Partnerships</Link>
-            <Link href="/demo">Privacy and Security</Link>
+            <Link href="/signup">Blog</Link>
+            <Link href="/signup">About</Link>
+            <Link href="/signup">Careers</Link>
+            <Link href="/signup">Press</Link>
+            <Link href="/signup">Partnerships</Link>
+            <Link href="/signup">Privacy and Security</Link>
           </div>
           <div>
             <h4>Support</h4>
-            <Link href="/demo">Help Center</Link>
-            <Link href="/demo">System Health</Link>
-            <Link href="/demo">Contact</Link>
-            <Link href="/demo">Cookie Preferences</Link>
+            <Link href="/signup">Help Center</Link>
+            <Link href="/signup">System Health</Link>
+            <Link href="/signup">Contact</Link>
+            <Link href="/signup">Cookie Preferences</Link>
           </div>
         </div>
       </div>

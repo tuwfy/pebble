@@ -115,7 +115,7 @@ export default function HomePage() {
                 <p className="split-label">{block.label}</p>
                 <h2>{block.title}</h2>
                 <p>{block.copy}</p>
-                <Link className="text-link" href="/demo">
+                <Link className="text-link" href="/signup">
                   Learn more →
                 </Link>
               </Reveal>
@@ -256,7 +256,7 @@ export default function HomePage() {
                   Join our growing community of 30,000+ Redditors. Ask questions and share feedback on what we&apos;re
                   building.
                 </p>
-                <Link href="/demo">r/pebblemoney →</Link>
+                <Link href="/signup">r/pebblemoney →</Link>
               </Reveal>
               <Reveal as="article" className="community-card" delay={120}>
                 <h3>Our Blog</h3>
@@ -264,7 +264,7 @@ export default function HomePage() {
                   We share expert insights and data-backed research that helps you with your money questions whether
                   big or small.
                 </p>
-                <Link href="/demo">Read now →</Link>
+                <Link href="/signup">Read now →</Link>
               </Reveal>
             </div>
           </div>
@@ -285,7 +285,7 @@ export default function HomePage() {
               </p>
             </Reveal>
             <Reveal delay={180}>
-              <Link className="btn-primary btn-large" href="/demo">
+              <Link className="btn-primary btn-large" href="/signup">
                 View pricing
               </Link>
             </Reveal>
