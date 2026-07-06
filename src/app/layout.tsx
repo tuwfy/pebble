@@ -19,7 +19,7 @@ const sourceSerif = Source_Serif_4({
 export const metadata: Metadata = {
   title: "Track, budget, plan, and do more with your money | Pebble",
   description:
-    "Budget, track your progress, and plan for the future—all in one app. Your home base for money clarity.",
+    "Budget, track your progress, and plan for the future,all in one app. Your home base for money clarity.",
 };
 
 export default function RootLayout({

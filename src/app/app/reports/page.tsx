@@ -37,7 +37,7 @@ export default function ReportsPage() {
         <header className="card-header">
           <div>
             <p className="card-kicker">Income vs Expenses</p>
-            <h2>{monthLabel(series[0].month)} – {monthLabel(series[series.length - 1].month)}</h2>
+            <h2>{monthLabel(series[0].month)} - {monthLabel(series[series.length - 1].month)}</h2>
           </div>
         </header>
         <BarChart data={months} />

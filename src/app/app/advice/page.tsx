@@ -58,7 +58,7 @@ export default function AdvicePage() {
         id: "runway",
         icon: ShieldCheck,
         title: "Strengthen your emergency fund",
-        body: `Your cash covers ${runway.toFixed(1)} months of expenses. Aim for 3–6 months. Auto-route ${dollars(monthlyBurn * 0.1)} per paycheck to savings.`,
+        body: `Your cash covers ${runway.toFixed(1)} months of expenses. Aim for 3-6 months. Auto-route ${dollars(monthlyBurn * 0.1)} per paycheck to savings.`,
       });
     } else if (runway > 8) {
       list.push({

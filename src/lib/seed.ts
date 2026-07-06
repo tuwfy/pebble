@@ -221,7 +221,7 @@ export function seedAccounts(): Account[] {
       balance: 612000.0,
       currency: "USD",
       isAsset: true,
-      mask: "—",
+      mask: ",",
       color: "#807a70",
       lastSyncedAt: now,
       syncStatus: "healthy",

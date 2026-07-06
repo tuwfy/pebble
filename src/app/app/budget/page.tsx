@@ -144,7 +144,7 @@ function BudgetRow({
         </span>
       ) : (
         <span className="bud-target">
-          {target > 0 ? `of ${dollars(target)}` : "—"}
+          {target > 0 ? `of ${dollars(target)}` : ","}
           <button type="button" className="icon-btn" onClick={() => setEditing(true)} aria-label="Edit budget">
             <Pencil size={12} />
           </button>

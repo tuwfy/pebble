@@ -18,20 +18,20 @@ const featureBlocks: Array<{
     id: "couples",
     label: "Net Worth",
     title: "All your accounts, in one place",
-    copy: "Connect all your bank accounts, credit cards, loans, real estate, and investments to see your entire financial picture in one place. When you and your partner both sync your accounts, you’ll get a shared view of your finances—making it easier to stay aligned and plan together.",
+    copy: "Connect all your bank accounts, credit cards, loans, real estate, and investments to see your entire financial picture in one place. When you and your partner both sync your accounts, you’ll get a shared view of your finances,making it easier to stay aligned and plan together.",
     variant: "accounts",
   },
   {
     label: "Transactions",
     title: "Every transaction in one list",
-    copy: "Pebble brings all your transactions into one clean, searchable list—no more jumping between apps or bank websites. You can mark transactions as reviewed to stay on top of your spending and quickly spot anything unexpected.",
+    copy: "Pebble brings all your transactions into one clean, searchable list,no more jumping between apps or bank websites. You can mark transactions as reviewed to stay on top of your spending and quickly spot anything unexpected.",
     variant: "transactions",
     reverse: true,
   },
   {
     label: "Recurring",
     title: "Take control of your subscriptions",
-    copy: "Pebble automatically detects your recurring subscriptions—like streaming services, gyms, or app memberships—so you never lose track of what you’re paying for. It’s an easy way to spot forgotten charges and take control of your monthly spending.",
+    copy: "Pebble automatically detects your recurring subscriptions,like streaming services, gyms, or app memberships,so you never lose track of what you’re paying for. It’s an easy way to spot forgotten charges and take control of your monthly spending.",
     variant: "recurring",
   },
   {
@@ -44,7 +44,7 @@ const featureBlocks: Array<{
   {
     label: "Goals",
     title: "Your goals, on track",
-    copy: "Create a clear plan to save for what matters—whether it’s a home, a vacation, or a rainy day fund. Set targets, track your progress, and stay motivated as you watch your savings grow over time.",
+    copy: "Create a clear plan to save for what matters,whether it’s a home, a vacation, or a rainy day fund. Set targets, track your progress, and stay motivated as you watch your savings grow over time.",
     variant: "goals",
   },
 ];
@@ -52,7 +52,7 @@ const featureBlocks: Array<{
 const press = [
   {
     quote:
-      "Pebble is the best budgeting app for anyone looking to cut expenses and increase savings—especially couples or families.",
+      "Pebble is the best budgeting app for anyone looking to cut expenses and increase savings,especially couples or families.",
     source: "Wall Street Journal",
     title: "The 5 Best Budgeting Apps to Make Managing Your Money Easier",
   },
@@ -132,7 +132,7 @@ export default function HomePage() {
               <p className="split-label">Apps</p>
               <h2>On every device, always in sync</h2>
               <p>
-                Pebble works seamlessly across web, iOS, and Android—so you can check in on your money anytime,
+                Pebble works seamlessly across web, iOS, and Android,so you can check in on your money anytime,
                 anywhere. Whether you&apos;re planning on a laptop or reviewing your budget on the go, your finances
                 are always in sync and ready when you are.
               </p>

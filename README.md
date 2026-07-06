@@ -1,6 +1,6 @@
 # Pebble
 
-A clean personal finance app — track accounts, budgets, net worth, and proactive money moves in one place.
+A clean personal finance app, track accounts, budgets, net worth, and proactive money moves in one place.
 
 Built with Next.js 16 (App Router), TypeScript, and CSS.
 
@@ -18,10 +18,10 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Scripts
 
-- `npm run dev` — start local dev server
-- `npm run build` — production build
-- `npm run start` — serve the production build
-- `npm run lint` — ESLint check
+- `npm run dev`, start local dev server
+- `npm run build`, production build
+- `npm run start`, serve the production build
+- `npm run lint`, ESLint check
 
 ## Deploy
 

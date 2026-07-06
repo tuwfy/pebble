@@ -98,7 +98,7 @@ export default function RecurringPage() {
             <AlertCircle size={16} />
             <div>
               <strong>Adobe Creative Cloud</strong>
-              <p>Low engagement — switch to the photography plan for $34.99/mo and save $20/mo.</p>
+              <p>Low engagement, switch to the photography plan for $34.99/mo and save $20/mo.</p>
             </div>
           </li>
         </ul>

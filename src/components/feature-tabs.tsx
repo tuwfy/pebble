@@ -15,7 +15,7 @@ const tabs = [
     id: "budget" as const,
     label: "Budget",
     title: "Budgeting that fits your life",
-    copy: "Create a budget that flexes to your needs — and not the other way around — so you can stay focused on the things that matter most.",
+    copy: "Create a budget that flexes to your needs, and not the other way around, so you can stay focused on the things that matter most.",
     variant: "budget" as const,
   },
   {
@@ -29,7 +29,7 @@ const tabs = [
     id: "plan" as const,
     label: "Plan",
     title: "Set goals (and crush them)",
-    copy: "From planning a vacation to a home remodel — track your goals and adjust your cash flow to make sure you stick the landing.",
+    copy: "From planning a vacation to a home remodel, track your goals and adjust your cash flow to make sure you stick the landing.",
     variant: "goals" as const,
   },
 ];
